@@ -1,0 +1,16 @@
+<section class="hero bg-light text-center py-5">
+  <div class="container">
+    <h1 class="fw-bold text-primary">Find Your Dream Home</h1>
+    <p class="text-muted">Explore thousands of properties across India.</p>
+    <a routerLink="/listings" class="btn btn-primary btn-lg mt-3">View Listings</a>
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="text-center mb-4">Featured Properties</h2>
+  <div class="row">
+    <div class="col-md-4 mb-4" *ngFor="let p of [1,2,3]">
+      <app-property-card></app-property-card>
+    </div>
+  </div>
+</section>
